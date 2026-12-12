@@ -1,5 +1,5 @@
 # CronFetcher
-
+Background: [How Do You Know a Cron Job Actually Ran?](https://scarminds.com/notes/agentless-cron-job-monitoring.html)
 **Agentless cron job monitoring for Red Hat Satellite / Foreman managed infrastructure.**
 
 CronFetcher discovers all cron jobs across your managed hosts, tracks their execution, and delivers a daily HTML report via email — no agents, no databases, no external dependencies.
