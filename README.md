@@ -43,7 +43,7 @@ CronFetcher discovers all cron jobs across your managed hosts, tracks their exec
 ### 1. Clone & Configure
 
 ```bash
-git clone https://github.com/youruser/cronfetcher.git /opt/cronfetcher
+git clone https://github.com/ScarMinds/CronFetcher/cronfetcher.git /opt/cronfetcher
 cd /opt/cronfetcher
 cp cronfetcher.conf.example cronfetcher.conf
 vim cronfetcher.conf   # Set SSH key, email, SMTP, etc.
